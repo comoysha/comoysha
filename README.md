@@ -4,13 +4,16 @@
 
 ---
 
-### 🚀 独立交付的完整产品
+### 🚀 已上线公开产品
 
-| 产品 | 形态与定位 | 核心工程与设计亮点 |
+<p align="center">
+  <a href="https://hub.comosha.cn/welcome"><img src="assets/bento-listention.jpg" width="49%" alt="听笺 · listention" /></a>&nbsp;<a href="https://pai.comosha.cn"><img src="assets/bento-pai.jpg" width="49%" alt="拍完帮你存" /></a>
+</p>
+
+| 产品 | 形态与状态 | 核心产品亮点 |
 | :--- | :--- | :--- |
-| **[听笺 · listention](https://hub.comosha.cn/welcome)** | Web 音视频深度阅读 | 跨区域 Worker 调度采集、多级 ASR 转录兜底、免登录完整体验流与双语原文/解读互跳阅读器 |
-| **[拍完帮你存](https://pai.comosha.cn)** | 微信小程序 · 单据病历归档 | 「拍完一步自动分诊直存 + 限时撤销」极简交互；同源 H5 测试台 + 无头浏览器增量验收闭环 |
-| **声轮 · EchoRing** | iOS 原生语音闪念记录 | Swift 原生开发；零边框纯色阶亮/暗双外观设计体系、Action Button / 快捷指令瞬时唤起 |
+| **[听笺 · listention](https://hub.comosha.cn/welcome)** | Web / iOS 音视频精读<br>🟢 已上线 · 免登录直接体验 | **把几十分钟的长视频与播客压缩成几分钟阅读**：将破碎时间轴字幕重组为整句流畅的中英双语精读，同一内容支持「信息图组 / 深度解读 / 双语原文」切换与原句时间戳溯源；聚合 YouTube、X、B站、播客与外刊主动订阅。 |
+| **[拍完帮你存](https://pai.comosha.cn)** | 微信小程序 · 家庭病历单据归档<br>🟢 已上线 · 微信扫码即用 | **解决跨医院复诊翻不到旧单、记不清数值的痛点**：纸质单拍照、电子报告存截图，一步自动归类并对齐不同医院版式的项目与指标（留存原单 + 限时撤销）；支持跨次复查数值变化对照，全家档案分人管理、按关键词秒找原单。 |
 
 ---
 
